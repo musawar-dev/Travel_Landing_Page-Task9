@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ExploreNow — Discover the World</title>
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <meta name="description"
+        content="ExploreNow — premium travel experiences, curated destinations, and exclusive packages. Book your next adventure with style." />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="ExploreNow">
+                <svg width="28" height="28" viewBox="0 0 48 48" aria-hidden="true">
+                    <defs>
+                        <linearGradient id="g-brand" x1="0" x2="1" y1="1" y2="0">
+                            <stop offset="0" stop-color="#00B3C8" />
+                            <stop offset="1" stop-color="#2563EB" />
+                        </linearGradient>
+                    </defs>
+                    <rect x="4" y="4" width="40" height="40" rx="10" fill="url(#g-brand)" />
+                    <path d="M24 12l3.5 7 7.5 1-5.5 5.3 1.3 7.7L24 29.5 17.2 33l1.3-7.7L13 20l7.5-1 3.5-7z"
+                        fill="#fff" />
+                </svg>
+                <span>Explore<strong>Now</strong></span>
+            </a>
+
+            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="nav" aria-label="Primary">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#contact">Contact</a>
+                <a href="#packages" class="btn btn-primary">Book Now</a>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <span class="sun">☀️</span><span class="moon">🌙</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Hero -->
+        <section id="home" class="hero">
+            <div class="hero-media">
+                <!-- Premium hero image (WebP) -->
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=80&fm=webp"
+                    alt="Aerial view of ocean and coastline" loading="eager" fetchpriority="high" class="hero-img"
+                    width="1800" height="1200" />
+                <div class="hero-overlay"></div>
+            </div>
+
+            <div class="container hero-content">
+                <h1 class="display reveal">
+                    Discover the World with <span class="accent">ExploreNow</span>
+                </h1>
+                <p class="lead reveal delay-1">
+                    Handpicked destinations, luxurious stays, and seamless itineraries — crafted for the modern
+                    traveler.
+                </p>
+
+                <!-- Search Bar -->
+                <form id="searchForm" class="search reveal delay-2" novalidate>
+                    <label class="visually-hidden" for="where">Destination</label>
+                    <input id="where" name="where" type="text" placeholder="Destination e.g. Bali" autocomplete="off"
+                        required />
+
+                    <label class="visually-hidden" for="when">Date</label>
+                    <input id="when" name="when" type="date" required />
+
+                    <label class="visually-hidden" for="budget">Budget</label>
+                    <input id="budget" name="budget" type="number" min="100" step="50" placeholder="Budget (USD)"
+                        required />
+
+                    <button class="btn btn-primary" type="submit">Search Trips</button>
+                    <p id="searchNote" class="form-note" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- Destinations -->
+        <section id="destinations" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Top Destinations</h2>
+                    <p class="section-lead">Six incredible places, curated for unforgettable memories.</p>
+                </div>
+
+                <div class="grid cards">
+                    <!-- Paris -->
+                    <article class="card reveal">
+                        <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=600&q=80&fm=webp"
+                            alt="Paris skyline with Eiffel Tower" loading="lazy" width="900" height="600" />
+                        <div class="card-body">
+                            <h3>Paris, France</h3>
+                            <p>Cafés, couture, and candlelit cruises on the Seine.</p>
+                        </div>
+                    </article>
+
+                    <!-- Bali -->
+                    <article class="card reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80&fm=webp"
+                            alt="Bali rice terraces" loading="lazy" width="900" height="600" />
+                        <div class="card-body">
+                            <h3>Bali, Indonesia</h3>
+                            <p>Emerald rice fields, tranquil temples, and golden beaches.</p>
+                        </div>
+                    </article>
+
+                    <!-- Tokyo -->
+                    <article class="card reveal delay-2">
+                        <img src="https://images.unsplash.com/photo-1549692520-acc6669e2f0c?auto=format&fit=crop&w=900&q=80&fm=webp"
+                            alt="Tokyo neon lights" loading="lazy" width="900" height="600" />
+                        <div class="card-body">
+                            <h3>Tokyo, Japan</h3>
+                            <p>Future-forward cityscapes and centuries-old tradition.</p>
+                        </div>
+                    </article>
+
+                    <!-- Santorini -->
+                    <article class="card reveal">
+                        <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=600&q=80&fm=webp"
+                            alt="Whitewashed houses of Santorini" loading="lazy" width="900" height="600" />
+                        <div class="card-body">
+                            <h3>Santorini, Greece</h3>
+                            <p>Cliffside sunsets and iconic blue domes over the Aegean.</p>
+                        </div>
+                    </article>
+
+                    <!-- New York -->
+                    <article class="card reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=600&q=80&fm=webp"
+                            alt="New York skyline" loading="lazy" width="900" height="600" />
+                        <div class="card-body">
+                            <h3>New York, USA</h3>
+                            <p>Skyscrapers, shows, and 24/7 energy.</p>
+                        </div>
+                    </article>
+
+                    <!-- Swiss Alps -->
+                    <article class="card reveal delay-2">
+                        <img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=format&fit=crop&w=900&q=80&fm=webp"
+                            alt="Swiss Alps with snowy peaks" loading="lazy" width="900" height="600" />
+                        <div class="card-body">
+                            <h3>Swiss Alps, Switzerland</h3>
+                            <p>Crystal lakes and world-class alpine escapes.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Packages -->
+        <section id="packages" class="section alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Exclusive Packages</h2>
+                    <p class="section-lead">Transparent pricing. Premium experiences. Seamless planning.</p>
+                </div>
+
+                <div class="grid plans">
+                    <article class="plan reveal">
+                        <h3>Weekend Getaway</h3>
+                        <p class="price"><span>$</span>499</p>
+                        <ul>
+                            <li>2 nights boutique stay</li>
+                            <li>Breakfast & airport transfers</li>
+                            <li>Guided city tour</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Enquire</a>
+                    </article>
+
+                    <article class="plan featured reveal delay-1" aria-label="Most popular">
+                        <div class="badge">Most Popular</div>
+                        <h3>Tropical Escape</h3>
+                        <p class="price"><span>$</span>1299</p>
+                        <ul>
+                            <li>5 nights luxury villa</li>
+                            <li>Private beach dinner</li>
+                            <li>Spa & cultural day tour</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-primary">Book Now</a>
+                    </article>
+
+                    <article class="plan reveal delay-2">
+                        <h3>Alpine Adventure</h3>
+                        <p class="price"><span>$</span>1799</p>
+                        <ul>
+                            <li>6 nights mountain lodge</li>
+                            <li>Rail pass & cable car</li>
+                            <li>Guided glacier hike</li>
+                        </ul>
+                        <a href="#contact" class="btn btn-outline">Enquire</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">What Travelers Say</h2>
+                    <p class="section-lead">Real stories from our community.</p>
+                </div>
+
+                <div class="testimonials">
+                    <article class="testimonial reveal">
+                        <img src="https://images.unsplash.com/photo-1548142813-c348350df52b?auto=format&fit=crop&w=160&q=80&fm=webp"
+                            alt="Portrait of traveler Emma" loading="lazy" width="160" height="160" />
+                        <div>
+                            <h3>Emma Wilson</h3>
+                            <p>“Flawless planning and stunning stays. The Bali trip felt truly bespoke.”</p>
+                        </div>
+                    </article>
+
+                    <article class="testimonial reveal delay-1">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=80&fm=webp"
+                            alt="Portrait of traveler Daniel" loading="lazy" width="160" height="160" />
+                        <div>
+                            <h3>Daniel Moore</h3>
+                            <p>“Top-tier service. ExploreNow made our Swiss itinerary effortless.”</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Let’s Plan Your Journey</h2>
+                    <p class="section-lead">Tell us where, when, and how you love to travel.</p>
+                </div>
+
+                <form id="contactForm" class="form" novalidate>
+                    <div class="grid form-grid">
+                        <div class="field">
+                            <label for="name">Full Name</label>
+                            <input id="name" name="name" type="text" placeholder="Jane Doe" required />
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Destinations, dates, preferences…"
+                            required></textarea>
+                    </div>
+
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                    <p id="formNote" class="form-note" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a class="brand mini" href="#home" aria-label="ExploreNow">
+                    <svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true">
+                        <rect x="4" y="4" width="40" height="40" rx="10" fill="url(#g-brand)" />
+                        <path d="M24 12l3.5 7 7.5 1-5.5 5.3 1.3 7.7L24 29.5 17.2 33l1.3-7.7L13 20l7.5-1 3.5-7z"
+                            fill="#fff" />
+                    </svg>
+                    <span>Explore<strong>Now</strong></span>
+                </a>
+                <p class="muted">© <span id="year"></span> ExploreNow. All rights reserved.</p>
+            </div>
+
+            <div class="footer-links">
+                <nav aria-label="Quick Links">
+                    <a href="#home">Home</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#packages">Packages</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </div>
+
+            <div class="social">
+                <a href="#" aria-label="Instagram" class="social-link">Insta</a>
+                <a href="#" aria-label="Twitter" class="social-link">X</a>
+                <a href="#" aria-label="Facebook" class="social-link">F</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to top -->
+    <button id="toTop" class="to-top" aria-label="Scroll to top">↑</button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
